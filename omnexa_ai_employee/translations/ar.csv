@@ -27,7 +27,7 @@ AI Employee Settings,إعدادات AI الموظف
 AI Employee User,AI الموظف مستخدم
 AI Employee Workcenter,AI الموظف مركز العمل
 AI OCR Provider,AI OCR Provider
-AI OCR Provider Register,AI OCR Provider Register
+AI OCR Provider Register,AI OCR المزود تسجيل
 AI Provider,AI المزود
 AI provider error: {0},AI مزود خطأ: {0}
 AI Provider Register,سجل AI المزود
@@ -81,7 +81,7 @@ Collection / Index,تحصيل / مؤشر
 Commission Accrual,استحقاق العمولات
 Commission Schedule,جدول العمولات
 Company,الشركة
-Company and Branch are required for van sales.,Company and Branch are required for van sales.
+Company and Branch are required for van sales.,الشركة و الفرع مطلوبة لـ van المبيعات.
 Completed,مكتمل
 Compliance checks complete,اكتملت فحوصات الامتثال
 Compliance Exceptions,استثناءات الامتثال
@@ -92,9 +92,9 @@ Compliance Reports,تقارير الامتثال
 Construction,المقاولات
 Construction & Engineering,المقاولات والهندسة
 Consumer Finance,التمويل الاستهلاكي
-Consumer Loan Application DocType not available.,Consumer Loan Application Doc Type not available.
+Consumer Loan Application DocType not available.,مستهلك قرض تطبيق Doc النوع ليس متاح.
 Content,محتوى
-Context Window,Context Window
+Context Window,السياق نافذة
 Conversation,Conversation
 Core ERP,ERP الأساسي
 Cost Center,مركز التكلفة
@@ -102,21 +102,21 @@ Could not complete ERP action for {0},تعذّر مكتمل ERP إجراء لـ 
 Country,الدولة
 Create,إنشاء
 Create or review your first **AI Agent** record from this workspace.,أنشئ أو راجع أول سجل **AI وكيل** من مساحة العمل هذه.
-Create or review your first **AI Conversation** record from this workspace.,Create or review your first **AI Conversation** record from this workspace.
+Create or review your first **AI Conversation** record from this workspace.,أنشئ أو راجع أول سجل **AI Conversation** من مساحة العمل هذه.
 Create or review your first **AI Provider** record from this workspace.,أنشئ أو راجع أول سجل **AI المزود** من مساحة العمل هذه.
 Created Consumer Loan Application {0},تاريخ الإنشاء مستهلك قرض تطبيق {0}
-Created CRM Case Ticket {0},Created CRM Case Ticket {0}
+Created CRM Case Ticket {0},تاريخ الإنشاء إدارة العملاء قضية تذكرة {0}
 Created draft HR Expense Claim {0},تاريخ الإنشاء مسودة الموارد البشرية المصروف مطالبة {0}
 Created draft HR Leave Application {0},تاريخ الإنشاء مسودة الموارد البشرية إجازة تطبيق {0}
 Created draft Sales Quotation {0},تاريخ الإنشاء مسودة مبيعات عرض سعر {0}
 Created draft Service Contract {0},تاريخ الإنشاء مسودة خدمة عقد {0}
-Created draft Trading Distribution Order {0},Created draft Trading Distribution Order {0}
-Created draft Trading Van Sales Invoice {0},Created draft Trading Van Sales Invoice {0}
+Created draft Trading Distribution Order {0},تاريخ الإنشاء مسودة التجارة التوزيع أمر {0}
+Created draft Trading Van Sales Invoice {0},تاريخ الإنشاء مسودة التجارة Van المبيعات الفاتورة {0}
 Created draft Work Order {0},تاريخ الإنشاء مسودة عمل أمر {0}
 Created Healthcare Appointment {0},تاريخ الإنشاء الرعاية الصحية موعد {0}
 Created PM Issue Log {0},تاريخ الإنشاء م مشكلة السجل {0}
 Created Restaurant Order {0},تاريخ الإنشاء المطاعم أمر {0}
-Created Service Ticket {0},Created Service Ticket {0}
+Created Service Ticket {0},تاريخ الإنشاء خدمة تذكرة {0}
 Credit Engine,محرك الائتمان
 Credit Risk,مخاطر الائتمان
 CRM,إدارة العملاء
@@ -124,7 +124,7 @@ Cross-module operations,عمليات متكاملة
 Currency,العملة
 Custom Documents,المستندات المخصصة
 Customer,العميل
-Customer Profile and Sales Representative are required for van sales.,Customer Profile and Sales Representative are required for van sales.
+Customer Profile and Sales Representative are required for van sales.,العميل الملف الشخصي و المبيعات مندوب مطلوبة لـ van المبيعات.
 Customer Service,العميل خدمة
 Dashboard,لوحة معلومات
 DeepSeek,Deep Seek
@@ -149,8 +149,8 @@ EasyOCR,Easy OCR
 Edit,تعديل
 Education,التعليم
 Email,البريد الإلكتروني
-Embedding Model,Embedding Model
-Enable OCR,Enable OCR
+Embedding Model,تضمين نموذج
+Enable OCR,تفعيل OCR
 Enable RAG / Vector Search,تفعيل RAG / البحث المتجه
 Enable Voice AI,Enable Voice AI
 Enabled,مفعّل
@@ -163,7 +163,7 @@ ERPGENEX — Core ERP,ERPGENEX — ERP الأساسي
 ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
 Error,خطأ
 Escalated,Escalated
-Escalation Email,Escalation Email
+Escalation Email,تصعيد البريد الإلكتروني
 Escalation Rule,قاعدة تصعيد الإيجار
 Event,حدث
 Executive Dashboard,لوحة المدير التنفيذية
@@ -183,7 +183,7 @@ Finance Group,المجموعة المالية
 Finance SoD Blocks,حظر فصل المهام (SoD)
 Finance Workcenter,مركز عمل المالية
 Fixed Assets,الأصول الثابتة
-For Ollama: models are auto-discovered when URL is set,For Ollama: models are auto-discovered when URL is set
+For Ollama: models are auto-discovered when URL is set,لـ Ollama: النماذج هم آلي discovered عند رابط هو مجموعة
 Form,نموذج
 Further,المزيد
 Gemini,Gemini
@@ -201,13 +201,13 @@ Guest,زائر
 Handover & defects (snagging),التسليم والعيوب
 Handover Package,حزمة التسليم
 Healthcare,الرعاية الصحية
-Healthcare Appointment DocType not available.,Healthcare Appointment Doc Type not available.
+Healthcare Appointment DocType not available.,الرعاية الصحية موعد Doc النوع ليس متاح.
 Help,مساعدة
 Home,الرئيسية
 Host,مضيف
 HR,الموارد البشرية
-HR Expense Claim DocType not available.,HR Expense Claim Doc Type not available.
-HR Leave Application DocType not available.,HR Leave Application Doc Type not available.
+HR Expense Claim DocType not available.,الموارد البشرية المصروف مطالبة Doc النوع ليس متاح.
+HR Leave Application DocType not available.,الموارد البشرية إجازة تطبيق Doc النوع ليس متاح.
 Hybrid,Hybrid
 IFRS 16 Liability,التزام الإيجار IFRS 16
 In Progress,قيد التنفيذ
@@ -227,7 +227,7 @@ Kimi,Kimi
 Land & project charter,الأرض وميثاق المشروع
 Land Parcel,قطعة أرض
 Language,اللغة
-Languages,Languages
+Languages,اللغات
 Last Activity,آخر النشاط
 Last Month,الشهر الماضي
 Last Provider,آخر المزود
@@ -248,9 +248,9 @@ Maintenance — service requests,الصيانة — طلبات الخدمة
 Management Agreement,اتفاقية إدارة
 Manufacturing,التصنيع
 Match Keywords (comma-separated),Match Keywords (comma-separated)
-Max Tokens,Max Tokens
+Max Tokens,الحد الأقصى الرموز
 Menu,القائمة
-Meta Cloud API phone_number_id,Meta Cloud API phone_number_id
+Meta Cloud API phone_number_id,Meta سحابة API هاتف رقم id
 Meta JSON,Meta JSON
 Model,نموذج
 Model discovery not implemented for {0},Model discovery not implemented for {0}
@@ -262,11 +262,11 @@ New,جديد
 No AI provider configured for route {0}. Add an AI Provider record.,لا AI مزود مُعدّ لـ مسار {0}. إضافة an AI المزود سجل.
 No Employee found for expense claim.,لا الموظف وُجد لـ مصروف مطالبة.
 No Employee found for leave application.,لا الموظف وُجد لـ إجازة طلب.
-No enabled WhatsApp channel account configured.,No enabled Whats App channel account configured.
+No enabled WhatsApp channel account configured.,لا مفعّل Whats تطبيق قناة حساب مُعدّ.
 No Item found for document line.,لا الصنف وُجد لـ مستند خط.
-No OCR provider configured. Create AI OCR Provider.,No OCR provider configured. Create AI OCR Provider.
+No OCR provider configured. Create AI OCR Provider.,لا OCR مزود مُعدّ. أنشئ AI OCR المزود.
 No Project Contract found for PM Issue Log.,لا مشروع عقد وُجد لـ م مشكلة السجل.
-No support ticket DocType available or missing Customer Profile.,No support ticket Doc Type available or missing Customer Profile.
+No support ticket DocType available or missing Customer Profile.,لا دعم تذكرة Doc النوع متاح أو مفقود العميل الملف الشخصي.
 None,لا شيء
 Notifications,الإشعارات
 Number Card,بطاقة رقمية
@@ -275,7 +275,7 @@ OCR Engine,OCR Engine
 OCR provider {0} registered. Wire engine SDK in deployment.,OCR provider {0} registered. Wire engine SDK in deployment.
 Ollama,Ollama
 Ollama Base URL,Ollama Base URL
-Ollama Default Model,Ollama Default Model
+Ollama Default Model,Ollama افتراضي نموذج
 Omnexa Accounting Settings,إعدادات محاسبة Omnexa
 Omnexa AI Employee Document Summary,Omnexa AI الموظف المستند ملخص
 Omnexa Marketplace Settings,إعدادات سوق Omnexa
@@ -286,7 +286,7 @@ Omnexa Stock Settings,إعدادات مخزون Omnexa
 Open,مفتوح
 Open AI Workcenter,فتح AI مركز العمل
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
-Open WebUI,Open Web UI
+Open WebUI,فتح Web واجهة المستخدم
 OpenAI,فتح AI
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
@@ -305,7 +305,7 @@ PENDING_APPROVAL,قيد الموافقة
 Permit Milestone,معلم التصريح
 Phone / Handle,Phone / Handle
 Platform & Administration,المنصة والإدارة
-PM Issue Log DocType not available.,PM Issue Log Doc Type not available.
+PM Issue Log DocType not available.,م مشكلة السجل Doc النوع ليس متاح.
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
 PMC Leasing Mandate,تفويض تأجير
 PMC Management Agreement,اتفاقية إدارة
@@ -319,7 +319,7 @@ PMC Rent Aging,أعمار الإيجارات
 PMC Rent Billing Register,سجل فوترة الإيجار
 PMC Rent Roll,سجل الإيجارات
 PMC Rental Contract Register,سجل عقود الإيجار
-Populated automatically from the provider URL,Populated automatically from the provider URL
+Populated automatically from the provider URL,Populated تلقائيًا من مزود رابط
 Port,المنفذ
 Portfolio & asset registry,المحفظة وسجل الأصول
 PostgreSQL pgvector,Postgre SQL pgvector
@@ -363,16 +363,16 @@ Report,تقرير
 Reservation register,سجل الحجوزات
 Reservations & unit holds,الحجوزات وحجز الوحدات
 Restaurant,المطاعم
-Restaurant Order DocType not available.,Restaurant Order Doc Type not available.
+Restaurant Order DocType not available.,المطاعم أمر Doc النوع ليس متاح.
 "Return here for shortcuts, charts, and lists for **AI Employee**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **AI الموظف**.
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
 Risk,مخاطر
 Role,الدور
-"Route Plan, Sales Representative, and Customer Profile are required for distribution orders.","Route Plan, Sales Representative, and Customer Profile are required for distribution orders."
+"Route Plan, Sales Representative, and Customer Profile are required for distribution orders.","مسار الخطة, مبيعات مندوب, و العميل الملف الشخصي مطلوبة لـ التوزيع أوامر."
 Route Target,مسار هدف
 Rule Code,رمز قاعدة
-Run Ecosystem Audit on Migrate,Run Ecosystem Audit on Migrate
+Run Ecosystem Audit on Migrate,تشغيل Ecosystem تدقيق في ترحيل
 Sales,مبيعات
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
@@ -381,15 +381,15 @@ Sales Commission Schedule,جدول عمولات المبيعات
 Sales Invoice,فاتورة مبيعات
 Sales Lead,عميل محتمل
 Sales Portal,بوابة المبيعات
-Sales Quotation DocType not available.,Sales Quotation Doc Type not available.
+Sales Quotation DocType not available.,المبيعات عرض سعر Doc النوع ليس متاح.
 Sales Register,سجل المبيعات
 Save,حفظ
 Search or type a command,ابحث أو اكتب أمرًا
 Search or type a command ({0}),ابحث أو اكتب أمرًا ({0})
 Sell,المبيعات
-Service Contract DocType not available.,Service Contract Doc Type not available.
+Service Contract DocType not available.,خدمة عقد Doc النوع ليس متاح.
 Services,الخدمات
-Set in Meta: /api/method/omnexa_ai_employee.api.whatsapp_webhook,Set in Meta: /api/method/omnexa_ai_employee.api.whatsapp_webhook
+Set in Meta: /api/method/omnexa_ai_employee.api.whatsapp_webhook,مجموعة في Meta : / واجهة برمجة / طريقة / omnexa ai موظف . واجهة برمجة . whatsapp webhook
 Settings,الإعدادات
 Shortcut,اختصار
 SME Microfinance,التمويل متناهي الصغر
@@ -408,7 +408,7 @@ System Manager,مدير النظام
 System Prompt,النظام مطالبة
 Task List,قائمة المهام
 Telegram,Telegram
-Temperature,Temperature
+Temperature,درجة الحرارة
 Tenant (Customer),المستأجر (العميل)
 Tesseract,Tesseract
 This Month,هذا الشهر
@@ -418,14 +418,14 @@ Timezone,المنطقة الزمنية
 Title,العنوان
 Today,اليوم
 ToDo,مهمة
-Tool,Tool
+Tool,أداة
 Top P,أعلى P
 Total,الإجمالي
 Tourism,السياحة
 Trading,التجارة
 Trading & Manufacturing,التجارة والتصنيع
-Trading Distribution Order DocType not available.,Trading Distribution Order Doc Type not available.
-Trading Van Sales Invoice DocType not available.,Trading Van Sales Invoice Doc Type not available.
+Trading Distribution Order DocType not available.,التجارة التوزيع أمر Doc النوع ليس متاح.
+Trading Van Sales Invoice DocType not available.,التجارة Van المبيعات الفاتورة Doc النوع ليس متاح.
 Trial Balance,ميزان المراجعة
 Unauthorized webhook call,Unauthorized webhook call
 Unit,وحدة
@@ -434,9 +434,9 @@ Unit inventory & sales readiness,مخزون الوحدات وجاهزية الب
 Unit inventory overview,نظرة عامة على مخزون الوحدات
 Unit Reservation,حجز وحدة
 Unit Reservation Register,سجل حجز الوحدات
-Unsupported provider type: {0},Unsupported provider type: {0}
+Unsupported provider type: {0},غير مدعوم مزود نوع: {0}
 Update,تحديث
-Used when Ollama is reachable; auto-picked from installed models if missing,Used when Ollama is reachable; auto-picked from installed models if missing
+Used when Ollama is reachable; auto-picked from installed models if missing,مستخدم عند Ollama هو reachable; آلي picked من مُثبَّت النماذج إذا مفقود
 User,مستخدم
 Vehicle Finance,تمويل المركبات
 Verify,تحقق
@@ -449,7 +449,7 @@ Webhook URL,Webhook URL
 Webhook Verify Token,Webhook Verify Token
 WhatsApp,Whats App
 WhatsApp Phone Number ID,WhatsApp الهاتف الرقم ID
-Work Order DocType not available.,Work Order Doc Type not available.
+Work Order DocType not available.,عمل أمر Doc النوع ليس متاح.
 Workflow State,حالة سير العمل
 Workspace,مساحة العمل
 Workspaces,مساحات العمل
