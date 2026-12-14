@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\":\"erpgenex-onboarding\",\"type\":\"onboarding\",\"data\":{\"onboarding_name\":\"ERPGENEX \\u2014 AI Employee\",\"col\":12}},{\"id\":\"ai-emp-title\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>AI Employee</b></span>\",\"col\":12}},{\"id\":\"ai-emp-sec-0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83e\\udd16 AI Employee</b></span>\",\"col\":12}},{\"id\":\"ai-emp-lnk-0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"AI Workcenter\",\"col\":4}},{\"id\":\"ai-emp-lnk-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"AI Agents\",\"col\":4}},{\"id\":\"ai-emp-lnk-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Conversations\",\"col\":4}},{\"id\":\"ai-emp-sp-1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ai-emp-sec-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83e\\udde0 Providers & Routing</b></span>\",\"col\":12}},{\"id\":\"ai-emp-lnk-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"AI Providers\",\"col\":4}},{\"id\":\"ai-emp-lnk-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Routing Rules\",\"col\":4}},{\"id\":\"ai-emp-lnk-5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Vector Stores\",\"col\":4}},{\"id\":\"ai-emp-lnk-6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OCR Providers\",\"col\":4}},{\"id\":\"ai-emp-sp-2\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ai-emp-sec-2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udce1 Channels</b></span>\",\"col\":12}},{\"id\":\"ai-emp-lnk-7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Channel Accounts\",\"col\":4}},{\"id\":\"ai-emp-sp-3\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ai-emp-sec-3\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\u2699\\ufe0f Settings</b></span>\",\"col\":12}},{\"id\":\"ai-emp-lnk-8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"AI Employee Settings\",\"col\":4}}]",
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 AI Employee\", \"col\": 12}}, {\"id\": \"ai-emp-title\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>AI Employee</b></span>\", \"col\": 12}}, {\"id\": \"ai-emp-sec-0\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83e\\udd16 AI Employee</b></span>\", \"col\": 12}}, {\"id\": \"ai-emp-lnk-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"AI Workcenter\", \"col\": 4}}, {\"id\": \"ai-emp-lnk-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"AI Agents\", \"col\": 4}}, {\"id\": \"ai-emp-lnk-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Conversations\", \"col\": 4}}, {\"id\": \"ai-emp-sp-1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ai-emp-sec-1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83e\\udde0 Providers & Routing</b></span>\", \"col\": 12}}, {\"id\": \"ai-emp-lnk-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"AI Providers\", \"col\": 4}}, {\"id\": \"ai-emp-lnk-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Routing Rules\", \"col\": 4}}, {\"id\": \"ai-emp-lnk-5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vector Stores\", \"col\": 4}}, {\"id\": \"ai-emp-lnk-6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"OCR Providers\", \"col\": 4}}, {\"id\": \"ai-emp-sp-2\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ai-emp-sec-2\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udce1 Channels</b></span>\", \"col\": 12}}, {\"id\": \"ai-emp-lnk-7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Channel Accounts\", \"col\": 4}}, {\"id\": \"ai-emp-sp-3\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ai-emp-sec-3\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\u2699\\ufe0f Settings</b></span>\", \"col\": 12}}, {\"id\": \"ai-emp-lnk-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"AI Employee Settings\", \"col\": 4}}, {\"id\": \"ai-emp-kpi-sp\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ai-emp-kpi-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcca KPIs</b></span>\", \"col\": 12}}, {\"id\": \"ai-emp-nc-0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"AI Agents\", \"col\": 4}}, {\"id\": \"ai-emp-nc-1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Conversations\", \"col\": 4}}, {\"id\": \"ai-emp-nc-2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"AI Providers\", \"col\": 4}}, {\"id\": \"ai-emp-nc-3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Routing Rules\", \"col\": 4}}, {\"id\": \"ai-emp-nc-4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Vector Stores\", \"col\": 4}}, {\"id\": \"ai-emp-nc-5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"OCR Providers\", \"col\": 4}}, {\"id\": \"ai-emp-nc-6\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Channel Accounts\", \"col\": 4}}, {\"id\": \"ai-emp-nc-7\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"AI Conversation Message\", \"col\": 4}}]",
  "creation": "2026-07-21 02:32:05.732438",
  "custom_blocks": [],
  "docstatus": 0,
@@ -16,7 +16,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "🤖 AI Employee",
+   "label": "\ud83e\udd16 AI Employee",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -59,7 +59,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "🧠 Providers & Routing",
+   "label": "\ud83e\udde0 Providers & Routing",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -113,7 +113,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "📡 Channels",
+   "label": "\ud83d\udce1 Channels",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -134,7 +134,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "⚙️ Settings",
+   "label": "\u2699\ufe0f Settings",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -152,17 +152,50 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-05 20:40:32.470812",
+ "modified": "2026-12-14 08:12:07.604314",
  "modified_by": "Administrator",
  "module": "Omnexa AI Employee",
  "name": "AI Employee",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "AI Agents",
+   "number_card_name": "AI Agents"
+  },
+  {
+   "label": "Conversations",
+   "number_card_name": "Conversations"
+  },
+  {
+   "label": "AI Providers",
+   "number_card_name": "AI Providers"
+  },
+  {
+   "label": "Routing Rules",
+   "number_card_name": "Routing Rules"
+  },
+  {
+   "label": "Vector Stores",
+   "number_card_name": "Vector Stores"
+  },
+  {
+   "label": "OCR Providers",
+   "number_card_name": "OCR Providers"
+  },
+  {
+   "label": "Channel Accounts",
+   "number_card_name": "Channel Accounts"
+  },
+  {
+   "label": "AI Conversation Message",
+   "number_card_name": "AI Conversation Message"
+  }
+ ],
  "owner": "Administrator",
  "parent_page": "",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 19.0,
+ "sequence_id": 41.0,
  "shortcuts": [
   {
    "color": "Blue",
